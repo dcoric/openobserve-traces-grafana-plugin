@@ -30,7 +30,7 @@
     "@testing-library/react": "^16.3.2",
     "@types/jest": "^29.5.0",
     "@types/node": "^24.0.0",
-    "@types/react": "^19.0.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.0.0",
     "@typescript-eslint/eslint-plugin": "^8.38.0",
     "@typescript-eslint/parser": "^8.38.0",
@@ -69,14 +69,14 @@
   },
   "dependencies": {
     "@emotion/css": "11.10.6",
-    "@grafana/data": "13.2.3",
-    "@grafana/i18n": "13.2.3",
-    "@grafana/plugin-ui": "0.17.6",
-    "@grafana/runtime": "13.2.3",
-    "@grafana/schema": "13.2.3",
-    "@grafana/ui": "13.2.3",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0"
+    "@grafana/data": "13.3.2",
+    "@grafana/i18n": "13.3.2",
+    "@grafana/plugin-ui": "0.18.0",
+    "@grafana/runtime": "13.3.2",
+    "@grafana/schema": "13.3.2",
+    "@grafana/ui": "13.3.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "packageManager": "npm@11.11.0"
 }
